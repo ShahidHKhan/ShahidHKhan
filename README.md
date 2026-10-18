@@ -161,5 +161,5 @@ B.S. in CS @ SUNY New Paltz
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=ShahidHKhan&color=3b82f6&style=flat&label=profile+views"/>
   <br/><br/>
-  <em>Open to AI engineering and SWE internship and new grad opportunities — graduating May 2027</em>
+  <em>Open to AI engineering and SWE internship and new grad opportunities — graduating with MS in May 2028</em>
 </div>
