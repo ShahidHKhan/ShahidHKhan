@@ -96,6 +96,7 @@ B.S. in CS @ SUNY New Paltz
 
 | | Role | Company | Period |
 |--|------|---------|--------|
+| 🟠 | DevOps Intern | **Zappd** | Nov 2026 – Present |
 | 🔵 | Information Technology Technician | **SUNY New Paltz** | Aug 2025 – Present |
 | 🟣 | AI Engineer Intern | **SUNY New Paltz** | Jun 2026 – Aug 2026 |
 | 🟢 | AI Quality Engineer Intern | **GridDevs** | Sep 2025 – Dec 2025 |
